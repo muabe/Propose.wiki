@@ -39,7 +39,9 @@ This is because Android native animation doesn't support touch events.
 [4. Combining animation](https://github.com/JaeWoongOh/propose-lib/wiki/4.-Combining-animation)<br>
 [5. Event](https://github.com/JaeWoongOh/propose-lib/wiki/5.-Event)<br>
 
-<br><br><br>--------------------------<br><br><br>
+<br><br><br>
+--------------------------------------------------------------------------------------------------------
+<br><br><br>
 
 
 
