@@ -1,4 +1,4 @@
-#### [English](#en) [(한국어)](#ko)
+#### [(English)](#en)  [(한국어)](#ko)
 # <a name="en"></a>Android Propose
 <i class="icon-cog"></i> 
 Even though the animation provided by Android is easy to use, <br>
@@ -85,4 +85,6 @@ Propose는 당신이 상상하는 모든 것을 가능하게 해줍니다.**
 [4. Combining animation](https://github.com/JaeWoongOh/propose-lib/wiki/4.-Combining-animation)<br>
 [5. Event](https://github.com/JaeWoongOh/propose-lib/wiki/5.-Event)<br>
 
+<br><br><br>
+--------
 <br><br><br>
