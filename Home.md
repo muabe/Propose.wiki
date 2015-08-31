@@ -29,7 +29,7 @@ This is because Android native animation doesn't support touch events.
 
 <br>
 #### Download
-- propose-1.0.jar
+- [propose-1.1.jar](https://raw.githubusercontent.com/JaeWoongOh/jaewoongoh.github.com/master/gist/propose/propose-1.1.jar)
 
 <br>
 #### Getting Started
