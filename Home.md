@@ -45,7 +45,7 @@ This is because Android native animation doesn't support touch events.
 
 
 
-#e<a name="ko"></a> Android Propos
+#<a name="ko"></a> Android Propos
 #### [(English)](#en)
 <i class="icon-cog"></i> 
 Android에서 제공하는 Animation은 쉽고 간편함에도 불구하고<br>
