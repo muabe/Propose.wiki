@@ -1,5 +1,5 @@
-[English](http://google.com) [한국어](http://google.com)
-# Android Propose
+#### [English](#en) [[한국어](#ko)]
+# <a name="en"></a>Android Propose
 <i class="icon-cog"></i> 
 Even though the animation provided by Android is easy to use, <br>
 developers are still customizing views.<br>
@@ -43,7 +43,7 @@ This is because Android native animation doesn't support touch events.
 
 
 
-# Android Propose
+# <a name="ko"></a>Android Propose
 <i class="icon-cog"></i> 
 Android에서 제공하는 Animation은 쉽고 간편함에도 불구하고<br>
 우리는 힘들게 CustomView를 만들어 사용합니다.<br>
@@ -86,4 +86,3 @@ Propose는 당신이 상상하는 모든 것을 가능하게 해줍니다.**
 [5. Event](https://github.com/JaeWoongOh/propose-lib/wiki/5.-Event)<br>
 
 <br><br><br>
-
