@@ -1,4 +1,4 @@
-####<a name="en"></a><br><br><br>
+####<a name="en"></a><br>
 # <a name="en"></a>Android Propose
 #### [(한국어)](#ko)
 <i class="icon-cog"></i> 
