@@ -39,12 +39,11 @@ This is because Android native animation doesn't support touch events.
 [4. Combining animation](https://github.com/JaeWoongOh/propose-lib/wiki/4.-Combining-animation)<br>
 [5. Event](https://github.com/JaeWoongOh/propose-lib/wiki/5.-Event)<br>
 
-<br><br><br>
-----------------------------------------------------------------------------------------
-<br><br><br>
+<br><br><br>--------------------------<br><br><br>
 
 
-# Android Propose<a name="ko"></a>
+
+#e<a name="ko"></a> Android Propos
 #### [(English)](#en)
 <i class="icon-cog"></i> 
 Android에서 제공하는 Animation은 쉽고 간편함에도 불구하고<br>
