@@ -41,6 +41,8 @@ This is because Android native animation doesn't support touch events.
 [5. Event](https://github.com/JaeWoongOh/propose-lib/wiki/5.-Event)<br>
 
 <br><br><br>
+----------------------------------------------------------------------------------------
+<br><br><br>
 
 ####<a name="ko"></a><br>
 # Android Propose
@@ -86,6 +88,4 @@ Propose는 당신이 상상하는 모든 것을 가능하게 해줍니다.**
 [4. Combining animation](https://github.com/JaeWoongOh/propose-lib/wiki/4.-Combining-animation)<br>
 [5. Event](https://github.com/JaeWoongOh/propose-lib/wiki/5.-Event)<br>
 
-<br><br><br>
---------
 <br><br><br>
