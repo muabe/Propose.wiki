@@ -1,6 +1,7 @@
+####<a name="en"></a>
 
-
-# <a name="en"></a>Android Propose<H4><a name="en"></a>[(한국어)](#ko)</H4> #
+# <a name="en"></a>Android Propose<H4>
+#### [(한국어)](#ko)
 <i class="icon-cog"></i> 
 Even though the animation provided by Android is easy to use, <br>
 developers are still customizing views.<br>
