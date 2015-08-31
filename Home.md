@@ -1,4 +1,4 @@
-#### [English](#en) [[한국어](#ko)]
+#### [English](#en) [[한국어]](#ko)
 # <a name="en"></a>Android Propose
 <i class="icon-cog"></i> 
 Even though the animation provided by Android is easy to use, <br>
