@@ -6,7 +6,6 @@
 [5. Event](https://github.com/JaeWoongOh/Android-Propose/wiki)<br>
 
 ---
-<br>
 
 ## [한국어](https://github.com/JaeWoongOh/Android-Propose/wiki/%EA%B0%9C%EC%9A%94)<br>
 [1. Propose란](https://github.com/JaeWoongOh/Android-Propose/wiki)<br>
