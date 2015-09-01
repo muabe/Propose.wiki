@@ -1,4 +1,4 @@
-## English(https://github.com/JaeWoongOh/Android-Propose/wiki)
+## [English](https://github.com/JaeWoongOh/Android-Propose/wiki)
 - [What's Propose](https://github.com/JaeWoongOh/Android-Propose/wiki)
 - [Basic](https://github.com/JaeWoongOh/Android-Propose/wiki)
 - [Motion](https://github.com/JaeWoongOh/Android-Propose/wiki)
@@ -7,7 +7,7 @@
 
 ---
 
-## 한국어(https://github.com/JaeWoongOh/Android-Propose/wiki)
+## [한국어](https://github.com/JaeWoongOh/Android-Propose/wiki)
 - [What's Propose](https://github.com/JaeWoongOh/Android-Propose/wiki)
 - [Basic](https://github.com/JaeWoongOh/Android-Propose/wiki)
 - [Motion](https://github.com/JaeWoongOh/Android-Propose/wiki)
