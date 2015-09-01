@@ -1,6 +1,6 @@
-[ [English] ](#en) &nbsp; [ [한국어] ](#ko) <br>
+[ [English] ](#en) &nbsp; [ [한국어] ](https://github.com/JaeWoongOh/Android-Propose/wiki/%EA%B0%9C%EC%9A%94) <br>
 
-#<a name="en"></a> Android Propose
+# Android Propose
 <i class="icon-cog"></i> 
 Even though the animation provided by Android is easy to use, <br>
 developers are still customizing views.<br>
