@@ -10,10 +10,10 @@
 <br>
 
 ## [한국어](https://github.com/JaeWoongOh/Android-Propose/wiki)
-- [What's Propose](https://github.com/JaeWoongOh/Android-Propose/wiki)
-- [Basic](https://github.com/JaeWoongOh/Android-Propose/wiki)
-- [Motion](https://github.com/JaeWoongOh/Android-Propose/wiki)
-- [Animation 조합](https://github.com/JaeWoongOh/Android-Propose/wiki)
+- [Propose란](https://github.com/JaeWoongOh/Android-Propose/wiki)
+- [기초](https://github.com/JaeWoongOh/Android-Propose/wiki)
+- [모션](https://github.com/JaeWoongOh/Android-Propose/wiki)
+- [애니메이션 조합](https://github.com/JaeWoongOh/Android-Propose/wiki)
 - [이벤트](https://github.com/JaeWoongOh/Android-Propose/wiki)
 
 <br><br>
