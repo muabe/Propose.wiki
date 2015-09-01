@@ -1,3 +1,3 @@
-[HOME](https://github.com/JaeWoongOh/Android-Propose/wiki)<br>
-- a
-- b  
+# [English](https://github.com/JaeWoongOh/Android-Propose/wiki)
+- [English](https://github.com/JaeWoongOh/Android-Propose/wiki)
+- [English](https://github.com/JaeWoongOh/Android-Propose/wiki)
