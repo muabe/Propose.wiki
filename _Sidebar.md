@@ -1,6 +1,6 @@
 ## [English](https://github.com/JaeWoongOh/Android-Propose/wiki)<br>
-[1. What's Propose](https://github.com/JaeWoongOh/Android-Propose/wiki)<br>
-[2. Starting](https://github.com/JaeWoongOh/Android-Propose/wiki)<br>
+[1. What's Propose](https://github.com/JaeWoongOh/Android-Propose/wiki/1.-What's-Propose)<br>
+[2. Starting](https://github.com/JaeWoongOh/Android-Propose/wiki/2.-Starting)<br>
 [3. Motion](https://github.com/JaeWoongOh/Android-Propose/wiki)<br>
 [4. Combining animation](https://github.com/JaeWoongOh/Android-Propose/wiki)<br>
 [5. Event](https://github.com/JaeWoongOh/Android-Propose/wiki)<br>
