@@ -1,3 +1,3 @@
-[HOME]()<br>
-        1. a
-  1. b
+[HOME](https://github.com/JaeWoongOh/Android-Propose/wiki)<br>
+- a
+- b  
