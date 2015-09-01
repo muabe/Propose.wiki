@@ -1,6 +1,13 @@
-## English
-### Android Propose
-- [English](https://github.com/JaeWoongOh/Android-Propose/wiki)
-- [English](https://github.com/JaeWoongOh/Android-Propose/wiki)
+## English(https://github.com/JaeWoongOh/Android-Propose/wiki)
+1. [What's Propose](https://github.com/JaeWoongOh/Android-Propose/wiki)
+2. [Basic](https://github.com/JaeWoongOh/Android-Propose/wiki)
+3. [Motion](https://github.com/JaeWoongOh/Android-Propose/wiki)
+4. [Combining animation](https://github.com/JaeWoongOh/Android-Propose/wiki)
+5. [Event](https://github.com/JaeWoongOh/Android-Propose/wiki)
 
-## 한국어
+## 한국어(https://github.com/JaeWoongOh/Android-Propose/wiki)
+1. [What's Propose](https://github.com/JaeWoongOh/Android-Propose/wiki)
+2. [Basic](https://github.com/JaeWoongOh/Android-Propose/wiki)
+3. [Motion](https://github.com/JaeWoongOh/Android-Propose/wiki)
+4. [Combining animation](https://github.com/JaeWoongOh/Android-Propose/wiki)
+5. [Event](https://github.com/JaeWoongOh/Android-Propose/wiki)
