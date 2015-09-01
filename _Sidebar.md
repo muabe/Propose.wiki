@@ -5,7 +5,6 @@
 [4. Combining animation](https://github.com/JaeWoongOh/Android-Propose/wiki)<br>
 [5. Event](https://github.com/JaeWoongOh/Android-Propose/wiki)<br>
 
-<br>
 ---
 <br>
 
