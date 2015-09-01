@@ -4,8 +4,6 @@
 [3. Motion](https://github.com/JaeWoongOh/Android-Propose/wiki/3.-Motion)<br>
 [4. Combining animation](https://github.com/JaeWoongOh/Android-Propose/wiki/4.-Combining-animation)<br>
 [5. Event](https://github.com/JaeWoongOh/Android-Propose/wiki/5.-Event)
-- [Samples](https://github.com/JaeWoongOh/Android-Propose/wiki/Samples)
-- [QnA](https://github.com/JaeWoongOh/Android-Propose/wiki/Samples)
 
 ---
 
@@ -16,4 +14,7 @@
 [4. 애니메이션 조합](https://github.com/JaeWoongOh/Android-Propose/wiki/4.-%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98-%EC%A1%B0%ED%95%A9)<br>
 [5. 이벤트](https://github.com/JaeWoongOh/Android-Propose/wiki)<br>
 
-<br><br>
+---
+
+- [Samples](https://github.com/JaeWoongOh/Android-Propose/wiki/Samples)
+- [QnA](https://github.com/JaeWoongOh/Android-Propose/wiki/Samples)
