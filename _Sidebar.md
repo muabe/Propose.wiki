@@ -9,7 +9,7 @@
 ---
 <br>
 
-## [한국어]
+## 한국어
 - [Propose란](https://github.com/JaeWoongOh/Android-Propose/wiki)
 - [시작하기](https://github.com/JaeWoongOh/Android-Propose/wiki)
 - [모션](https://github.com/JaeWoongOh/Android-Propose/wiki)
