@@ -1,5 +1,6 @@
+[ [English] ](#en) &nbsp; [ [한국어] ](#ko) <br>
+
 #<a name="en"></a> Android Propose
-#### [(한국어)](#ko)
 <i class="icon-cog"></i> 
 Even though the animation provided by Android is easy to use, <br>
 developers are still customizing views.<br>
