@@ -16,5 +16,5 @@
 
 ---
 
-- [Samples](https://github.com/JaeWoongOh/Android-Propose/wiki/Samples)
-- [QnA](https://github.com/JaeWoongOh/Android-Propose/wiki/Samples)
+[Samples](https://github.com/JaeWoongOh/Android-Propose/wiki/Samples)<br>
+[QnA](https://github.com/JaeWoongOh/Android-Propose/wiki/Samples)<br>
