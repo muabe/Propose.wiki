@@ -8,7 +8,7 @@
 ---
 
 ## [한국어](https://github.com/JaeWoongOh/Android-Propose/wiki/%EA%B0%9C%EC%9A%94)<br>
-[1. Propose란](https://github.com/JaeWoongOh/Android-Propose/wiki)<br>
+[1. Propose란](https://github.com/JaeWoongOh/Android-Propose/wiki/1.-Propose%EB%9E%80)<br>
 [2. 시작하기](https://github.com/JaeWoongOh/Android-Propose/wiki)<br>
 [3. 모션](https://github.com/JaeWoongOh/Android-Propose/wiki)<br>
 [4. 애니메이션 조합](https://github.com/JaeWoongOh/Android-Propose/wiki)<br>
