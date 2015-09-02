@@ -1,6 +1,3 @@
-[ [English] ](https://github.com/JaeWoongOh/Android-Propose/wiki)
-&nbsp;
-[ [한국어] ](https://github.com/JaeWoongOh/Android-Propose/wiki/%EA%B0%9C%EC%9A%94) <br>
 
 # Android Propose
 <i class="icon-cog"></i> 
@@ -41,10 +38,4 @@ This is because Android native animation doesn't support touch events.
 [3. Motion](https://github.com/JaeWoongOh/Android-Propose/wiki/3.-Motion)<br>
 [4. Combining animation](https://github.com/JaeWoongOh/Android-Propose/wiki/4.-Combining-animation)<br>
 [5. Event](https://github.com/JaeWoongOh/Android-Propose/wiki/5.-Event)<br>
-
-<br><br><br>
---------------------------------------------------------------------------------------------------------
-<br><br><br>
-
-
 
