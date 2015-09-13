@@ -25,7 +25,7 @@ This is because Android native animation doesn't support touch events.
 ---
 - Propose is not dependent unlike CustomView.
 - You can add interactions without customizing views.
-- You can apply this feature to all sort of views such as LinearLayout, FrameLayout, Viewgroup.
+- You can apply this feature to all sort of views such as Viewgroup, CustomView.
 
 <br>
 #### Download
