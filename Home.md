@@ -28,8 +28,13 @@ This is because Android native animation doesn't support touch events.
 - You can apply this feature to all sort of views such as Viewgroup, CustomView.
 
 <br>
-#### Download
-- [propose-1.1.jar](https://raw.githubusercontent.com/JaeWoongOh/jaewoongoh.github.com/master/gist/propose/propose-1.1.jar)
+#### Gradle
+Put a new build rule on your gradle.build file.
+```
+dependencies {
+    compile 'com.markjmind.propose:propose:1.1.0'
+}
+```
 
 <br>
 #### Getting Started
