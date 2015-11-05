@@ -33,7 +33,7 @@ This is because Android native animation doesn't support touch events.
 Put a new build rule on your gradle.build file.
 ```
 dependencies {
-    compile 'com.markjmind.propose:propose:1.1.0'
+    compile 'com.markjmind.propose:propose:1.1.+'
 }
 ```
 
