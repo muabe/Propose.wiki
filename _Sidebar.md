@@ -24,7 +24,7 @@
 
 ---
 
-- **[프로젝트관리(Trello)](https://github.com/JaeWoongOh/Android-Propose/issues/new)**<br>
+- **[프로젝트관리](https://trello.com/b/pYiqclvp/propose)**<br>
 - **[ _QnA_ ](https://github.com/JaeWoongOh/Android-Propose/issues/new)**<br>
 <br>
 
