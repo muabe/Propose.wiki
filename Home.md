@@ -30,9 +30,9 @@ This is because Android native animation doesn't support touch events.
 - Propose is not dependent unlike CustomView.
 - You can add interactions without customizing views.
 - You can apply this feature to all sort of views such as Viewgroup, CustomView.
-
 <br>
-#How to use?
+
+# How to use?
 #### Gradle
 Put a new build rule on your gradle.build file.
 ```
