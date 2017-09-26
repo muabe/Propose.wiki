@@ -1,1 +1,1 @@
-Class Diagram
+![Class Diagram](https://github.com/muabe/Propose/blob/master/images/class_d.png)
