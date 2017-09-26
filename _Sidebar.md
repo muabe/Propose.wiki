@@ -20,8 +20,8 @@
 **[ _클래스 다이어그램_ ](https://github.com/JaeWoongOh/Android-Propose/wiki/Samples)**<br>
 **[ _JavaDoc_ ](https://github.com/JaeWoongOh/Android-Propose/wiki/Samples)**<br>
 **[ _Samples_ ](https://github.com/JaeWoongOh/Android-Propose/wiki/Samples)**<br>
-**[ _QnA_ ](https://github.com/JaeWoongOh/Android-Propose/issues/new)**<br>
 
 ---
 
 **[프로젝트관리(Trello)](https://github.com/JaeWoongOh/Android-Propose/issues/new)**<br>
+**[ _QnA_ ](https://github.com/JaeWoongOh/Android-Propose/issues/new)**<br>
