@@ -15,7 +15,6 @@
 개발자들은 사람들의 기억에 남는 돋보이는 앱, 게임같이 액티브한 앱을 만들고 싶을겁니다.<br>
 하지만 쉽게 할 수 있는 방법을 찾지 못했습니다.<br><br>
 
-### Propose API는 앱의 동적기능, 게임, 유아용 이북 등 다양한 분야로 활용될수 있습니다.
 ![graph](https://github.com/muabe/Propose/blob/master/images/graph2.gif)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![pager](https://github.com/muabe/Propose/blob/master/images/pager2.gif)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![cube](https://github.com/muabe/Propose/blob/master/images/cube2.gif)
 <br><br>
 위 처럼 책장을 넘기는 모션을 만들기 위해 1000 라인으로 구성된 코드가 사용되었는데<br> 
