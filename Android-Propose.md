@@ -37,9 +37,9 @@ Propose를 사용한다면 몇줄의 코드만으로 책장을 넘기는 모션�
 <br>
 
 
-### Propose 라이브러리 Import
+### Propose Import
 ---
-Android Gradle 파일에 아래 코드를 추가하여 Import 할수 있습니다<br>
+Android Gradle 파일에 아래 코드를 추가하여 라이브러리를 Import 할수 있습니다<br>
 ```
 compile 'com.markjmind.propose:propose:1.1.+'
 ```
@@ -51,7 +51,7 @@ compile 'com.markjmind.propose:propose:1.1.+'
 ### 개발문서
 ---
  개발문서는 Github Wiki에 작성 되었고 세부 목차 아래를 링크를 참조하세요
-- Propose개요
+- Propose 개요
 - 아키텍쳐
 - 클래스 다이어그램
 - 개발 가이드
@@ -62,7 +62,7 @@ compile 'com.markjmind.propose:propose:1.1.+'
 <br>
 
 ### 프로젝트 관리
-
+---
  - Trello
  - Issues
  
