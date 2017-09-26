@@ -17,8 +17,8 @@
 
 ![graph](https://github.com/muabe/Propose/blob/master/images/graph2.gif)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![pager](https://github.com/muabe/Propose/blob/master/images/pager2.gif)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![cube](https://github.com/muabe/Propose/blob/master/images/cube2.gif)
 <br><br>
-위 처럼 모션을 만들기 위해 각 1000 라인으로 구성된 코드가 사용되었는데<br> 
-물리적인 좌표 연산과 View를 표현하기 위한 알고리즘들이 필요 했습니다.<br>
+일반적으로 위 처럼 모션을 만들기 위해 각 1000 라인으로 구성된 코드가 사용되어야 하는데<br> 
+물리적인 좌표 연산과 View를 표현하기 위한 알고리즘들이 필요하기 때문입니다.<br>
 
 더 많은것을 해야한다면 게임엔진을 사용해야 할것입니다.<br>
 엔진을 사용한다면 기술을 습득해야하는 어려움과 Android의 API, 리소스를 사용할수 없게 되어 버립니다.<br>
@@ -26,7 +26,7 @@
 ### Propose는 모션을 쉽게 구현할수 있는 안드로이드 오픈 라이브러리 입니다
 다시말해 Propose는 동적-인터렉션을 구현하기 위한 API를 제공합니다.<br>
 <br>
-Propose를 사용한다면 몇줄의 코드만으로 책장을 넘기는 모션을 만들수 있습니다.<br>
+Propose를 사용한다면 몇줄의 코드만으로 모션을 만들수 있습니다.<br>
 아래 소개영상으로 얼마나 쉽게 모션을 개발할 수 있는지 알수 있습니다.<br><br>
 
 > #### [소개 영상보기](https://youtu.be/v0gIuIK3Ww4) <br>
