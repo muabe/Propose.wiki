@@ -17,7 +17,7 @@
 
 ---
 
-- **[ _아키텍쳐_ ](https://github.com/JaeWoongOh/Android-Propose/wiki/Samples)**<br>
+- **[ _아키텍쳐_ ](https://github.com/muabe/Propose/wiki/architecture)**<br>
 - **[ _클래스 다이어그램_ ](https://github.com/JaeWoongOh/Android-Propose/wiki/Samples)**<br>
 - **[ _JavaDoc_ ](https://github.com/JaeWoongOh/Android-Propose/wiki/Samples)**<br>
 - **[ _Samples_ ](https://github.com/JaeWoongOh/Android-Propose/wiki/Samples)**<br>
