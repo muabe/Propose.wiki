@@ -18,7 +18,7 @@
 ---
 
 - **[ _아키텍쳐_ ](https://github.com/muabe/Propose/wiki/architecture)**<br>
-- **[ _클래스 다이어그램_ ](https://github.com/muabe/Propose/wiki/Samples)**<br>
+- **[ _클래스 다이어그램_ ](https://github.com/muabe/Propose/wiki/Class-Diagram)**<br>
 - **[ _JavaDoc_ ](https://github.com/muabe/Propose/wiki/Samples)**<br>
 - **[ _Samples_ ](https://github.com/muabe/Propose/wiki/Samples)**<br>
 
