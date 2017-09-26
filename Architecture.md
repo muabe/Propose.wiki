@@ -51,5 +51,5 @@ Motion Layer에서 하는일은 크게 Actor, Animtion, Gesture, Touch Engine 4�
   ex)fling시 view가 미끄러지듯이 이동함
 - **Motion Engine**<br>
   사용자의 Interaction에 따른 touch 좌표를 정의된 Actor와 Animation에 맞춰 화면상의 Motion을 표현합니다.<br>
-  touch 좌표 Actor의 value값으로 변환 하고 이를 Animation의 value값으로 변환해주는 역할을하며 <br>
-  최종적으로 화면에 움직이는 View를 뿌려주게 됩니다.<br>
+  touch 좌표 Actor의 value값으로 변환 하고 이를 Animation의 value값으로 <br>
+  변환해주는 역할을하며 최종적으로 화면에 움직이는 View를 뿌려주게 됩니다.<br>
