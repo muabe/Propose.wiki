@@ -17,7 +17,7 @@
 
 ![graph](https://github.com/muabe/Propose/blob/master/images/graph2.gif)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![pager](https://github.com/muabe/Propose/blob/master/images/pager2.gif)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![cube](https://github.com/muabe/Propose/blob/master/images/cube2.gif)
 <br><br>
-위 처럼 책장을 넘기는 모션을 만들기 위해 1000 라인으로 구성된 코드가 사용되었는데<br> 
+위 처럼 모션을 만들기 위해 각 1000 라인으로 구성된 코드가 사용되었는데<br> 
 물리적인 좌표 연산과 View를 표현하기 위한 알고리즘들이 필요 했습니다.<br>
 
 더 많은것을 해야한다면 게임엔진을 사용해야 할것입니다.<br>
@@ -32,6 +32,7 @@ Propose를 사용한다면 몇줄의 코드만으로 책장을 넘기는 모션�
 > #### [소개 영상보기](https://youtu.be/v0gIuIK3Ww4) <br>
 [![Android Propose Story book](https://github.com/muabe/Minor-League/blob/master/images/propose/book%20flip.png)](https://youtu.be/v0gIuIK3Ww4)
 <br>
+### Propose API는 앱의 동적기능, 게임, 유아용 이북 등 다양한 분야로 활용될수 있습니다
 <br>
 <br>
 <br>
