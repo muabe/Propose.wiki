@@ -8,6 +8,7 @@
 ---
 
 ## **[한국어](https://github.com/JaeWoongOh/Android-Propose/wiki/%EA%B0%9C%EC%9A%94)**<br>
+#### 개발가이드
 [1. Propose란](https://github.com/JaeWoongOh/Android-Propose/wiki/1.-Propose%EB%9E%80)<br>
 [2. 시작하기](https://github.com/JaeWoongOh/Android-Propose/wiki/2.-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)<br>
 [3. 모션](https://github.com/JaeWoongOh/Android-Propose/wiki/3.-%EB%AA%A8%EC%85%98)<br>
@@ -16,12 +17,12 @@
 
 ---
 
-**[ _아키텍쳐_ ](https://github.com/JaeWoongOh/Android-Propose/wiki/Samples)**<br>
-**[ _클래스 다이어그램_ ](https://github.com/JaeWoongOh/Android-Propose/wiki/Samples)**<br>
-**[ _JavaDoc_ ](https://github.com/JaeWoongOh/Android-Propose/wiki/Samples)**<br>
-**[ _Samples_ ](https://github.com/JaeWoongOh/Android-Propose/wiki/Samples)**<br>
+- **[ _아키텍쳐_ ](https://github.com/JaeWoongOh/Android-Propose/wiki/Samples)**<br>
+- **[ _클래스 다이어그램_ ](https://github.com/JaeWoongOh/Android-Propose/wiki/Samples)**<br>
+- **[ _JavaDoc_ ](https://github.com/JaeWoongOh/Android-Propose/wiki/Samples)**<br>
+- **[ _Samples_ ](https://github.com/JaeWoongOh/Android-Propose/wiki/Samples)**<br>
 
 ---
 
-**[프로젝트관리(Trello)](https://github.com/JaeWoongOh/Android-Propose/issues/new)**<br>
-**[ _QnA_ ](https://github.com/JaeWoongOh/Android-Propose/issues/new)**<br>
+- **[프로젝트관리(Trello)](https://github.com/JaeWoongOh/Android-Propose/issues/new)**<br>
+- **[ _QnA_ ](https://github.com/JaeWoongOh/Android-Propose/issues/new)**<br>
