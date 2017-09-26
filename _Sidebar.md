@@ -9,7 +9,7 @@
 
 ## **[한국어](https://github.com/JaeWoongOh/Android-Propose/wiki/%EA%B0%9C%EC%9A%94)**<br>
 - 개발가이드 <br>
-[1. Propose란](https://github.com/JaeWoongOh/Android-Propose/wiki/1.-Propose%EB%9E%80)<br>
+[1. Propose 개요](https://github.com/JaeWoongOh/Android-Propose/wiki/1.-Propose%EB%9E%80)<br>
 [2. 시작하기](https://github.com/JaeWoongOh/Android-Propose/wiki/2.-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)<br>
 [3. 모션](https://github.com/JaeWoongOh/Android-Propose/wiki/3.-%EB%AA%A8%EC%85%98)<br>
 [4. 애니메이션 조합](https://github.com/JaeWoongOh/Android-Propose/wiki/4.-%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98-%EC%A1%B0%ED%95%A9)<br>
