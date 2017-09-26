@@ -51,20 +51,20 @@ compile 'com.markjmind.propose:propose:1.1.+'
 ### 개발문서
 ---
  개발문서는 Github Wiki에 작성 되었고 세부 목차 아래를 링크를 참조하세요
-- Propose 개요
-- 아키텍쳐
-- 클래스 다이어그램
-- 개발 가이드
-- Sample
-- JavaDoc
-- 앞으로의 방향
+- [Propose 개요](https://github.com/muabe/Propose/wiki/1.-Propose-%EA%B0%9C%EC%9A%94)
+- [개발 가이드](https://github.com/JaeWoongOh/Android-Propose/wiki/2.-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)
+- [아키텍쳐](https://github.com/muabe/Propose/wiki/architecture)
+- [클래스 다이어그램](https://github.com/JaeWoongOh/Android-Propose/wiki/Samples)
+- [JavaDoc](https://github.com/JaeWoongOh/Android-Propose/wiki/Samples)
+- [Sample](https://github.com/JaeWoongOh/Android-Propose/wiki/Samples)
 <br>
 <br>
 
 ### 프로젝트 관리
 ---
- - Trello
- - Issues
+ - [Trello](https://trello.com/b/pYiqclvp/propose)
+ - [Issues](https://github.com/JaeWoongOh/Android-Propose/issues)
+ - [ _QnA_ ](https://github.com/JaeWoongOh/Android-Propose/issues/new)
  
 <br>
 <br>
