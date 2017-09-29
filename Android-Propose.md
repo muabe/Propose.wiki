@@ -31,7 +31,7 @@ Propose를 사용한다면 몇줄의 코드만으로 모션을 만들수 있습�
 > #### [소개 영상보기](https://youtu.be/v0gIuIK3Ww4) <br>
 [![Android Propose Story book](https://github.com/muabe/Minor-League/blob/master/images/propose/book%20flip.png)](https://youtu.be/v0gIuIK3Ww4)
 <br>
-### Propose API는 앱의 동적기능, 게임, 유아용 이북 등 다양한 분야로 활용될수 있습니다
+Propose API는 앱의 동적기능, 게임, 유아용 이북 등 다양한 분야로 활용될수 있습니다
 <br>
 <br>
 <br>
