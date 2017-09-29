@@ -25,7 +25,9 @@
 
 ### Propose는 모션을 쉽게 구현할수 Touch Animatoin 엔진 입니다
 다시말해 Propose는 동적-인터렉션을 구현하기 위한 API를 제공합니다.<br>
+
 ![compare](https://github.com/muabe/Propose/blob/master/images/compare.png)<br>
+
 Propose를 사용한다면 몇줄의 코드만으로 모션을 만들수 있습니다.<br>
 아래 소개영상으로 얼마나 쉽게 모션을 개발할 수 있는지 알수 있습니다.<br><br>
 
