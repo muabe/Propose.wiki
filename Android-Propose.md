@@ -2,7 +2,7 @@
 ![wife](https://github.com/muabe/Propose/blob/master/images/wife.jpg) <br>
  내가 잘하는 것으로 사랑하는 이에게 감동을 전해주고 싶었습니다<br>
  이야기책을 만들어 청혼하고 싶었지만 내 마음을 표현하기 위한 시간은 턱없이 부족했죠.<br>
- 간절함은 Animation과 Motion의 조합을 생각해 냈고 이렇게 애정과 정성으로 Propose는 시작되었습니다.
+ 간절함은 Touch Animation Engine을 생각해 냈고 이렇게 애정과 정성으로 Propose는 시작되었습니다.
 <br>
 <br>
 
