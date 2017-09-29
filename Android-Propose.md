@@ -75,8 +75,17 @@ compile 'com.markjmind.propose:propose:1.1.+'
 <br>
 <br>
 
-
-
+### LICENSE
+---
+This copy of Propose is licensed under the<br>
+Lesser General Public License (LGPL), version 2.1 ("the License").<br>
+See the License for details about distribution rights, and the<br>
+specific rights regarding derivate works.<br>
+<br>
+You may obtain a copy of the License at:<br>
+[http://www.gnu.org/licenses/licenses.html](http://www.gnu.org/licenses/licenses.html)
+<br>
+<br>
 
 
  
