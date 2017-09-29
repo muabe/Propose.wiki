@@ -23,7 +23,7 @@
 엔진을 사용한다면 기술을 습득해야하는 어려움과 Android의 API, 리소스를 사용할수 없게 되어 버립니다.<br>
 <br>
 <br>
-### Propose는 모션을 쉽게 구현 가능한 Touch Animatoin 엔진 입니다
+### Propose는 쉽게 모션 구현이 가능한 Touch Animatoin 엔진 입니다
 ---
 다시 말해 Propose는 동적-인터랙션을 구현하기 위한 API를 제공합니다.<br>
 Propose를 사용한다면 몇 줄의 코드만으로 모션을 만들수 있습니다.<br>
