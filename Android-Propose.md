@@ -37,14 +37,14 @@ Propose를 사용한다면 몇줄의 코드만으로 모션을 만들수 있습�
 <br>
 <br>
 
-## 개발환경
+### 개발환경
 ---
 Android SDK 3.0 이상
 <br>
 <br>
 <br>
 
-## Propose Import
+### Propose Import
 ---
 Android Gradle 파일에 아래 코드를 추가하여 라이브러리를 Import 할수 있습니다<br>
 ```
