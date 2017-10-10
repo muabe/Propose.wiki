@@ -7,7 +7,7 @@
 <br>
 <br>
 
-# Propose 란
+## Propose 란
 ---
 
 모바일앱을 개발하면서 어렵다고 생각한 것중 하나는<br>
@@ -33,19 +33,28 @@ Propose를 사용한다면 몇 줄의 코드만으로 모션을 만들수 있습
 > #### [소개 영상보기](https://youtu.be/v0gIuIK3Ww4) <br>
 [![Android Propose Story book](https://github.com/muabe/Minor-League/blob/master/images/propose/book%20flip.png)](https://youtu.be/v0gIuIK3Ww4)
 <br>
-Propose API는 앱의 동적기능, 게임, 유아용 이북 등 다양한 분야로 활용될 수 있습니다
-<br>
 <br>
 <br>
 
-### 일반 개발 vs Propose 개발
+### 일반개발 ***VS*** Propose
 ---
-아래는 동적인 3D Flip 화면 개발시 개발공수를 비교한 도표 입니다.
+일반적인 터치 모션 개발 방법으로 canvas를 재정의하고 물리적인 터치 좌표를 적용 등 하드코딩 방식으로 개발을 해야합니다.<br>
+Propose를 사용한다면 쉬운 모션 구현과 간단한 코드 유지관리가 가능합니다.<br>
+<br>
+아래는 동적인 3D Flip 화면 개발시 CustomView와 Propose의 개발 공수를 비교한 도표 입니다.
 ![compare](https://github.com/muabe/Propose/blob/master/images/conpare1.png)<br>
+
 <br>
 <br>
 
+<br>
+Propose API는 앱의 동적기능, 게임, 유아용 이북 등 다양한 분야로 활용될 수 있습니다
 
+<br>
+<br>
+<br>
+
+## Propose 개발
 ### 개발환경
 ---
 Android SDK 3.0 이상
