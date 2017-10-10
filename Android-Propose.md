@@ -46,10 +46,10 @@ Propose를 사용한다면 쉬운 모션 구현과 간단한 코드 유지관리
 
 3D Flip 구현 | 일반 개발 | Propose
 :---: | :---: | :---:
-개발 난이도 | 고급 개발자 | 초급 개발자
-코드 라인수 | 500~100 라인 | 10~20 라인
-재사용/확장성 | 전체 소스코드 수정 | 애니메이션 추가 및 조합
-안정성 | Thread 자체관리(에러율 높음) | Android SDK에서 Thread 자동관리
+개발 난이도 | 고급 개발자 | **초급 개발자**
+코드 라인수 | 500~100 라인 | **10~20 라인**
+재사용/확장성 | 전체 소스코드 수정 | **애니메이션 추가 및 조합**
+안정성 | Thread 자체관리(에러율 높음) | **Android SDK에서 Thread 자동관리**
 
 ``` 
 Propose는 고급스럽고 사용자 친화적 모션(부드럽게) 구현과 모바일 리소스 최소화, 
@@ -90,7 +90,7 @@ compile 'com.markjmind.propose:propose:1.1.+'
 - [아키텍쳐](https://github.com/muabe/Propose/wiki/architecture)
 - [클래스 다이어그램](https://github.com/muabe/Propose/wiki/Class-Diagram)
 - [JavaDoc](http://muabe.github.io/Propose/)
-- [Sample](https://github.com/muabe/Propose/wiki/Samples)
+- [Samples](https://github.com/muabe/Propose/wiki/Samples)
 <br>
 <br>
 
