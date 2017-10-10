@@ -13,7 +13,7 @@ Graph - [Source](https://github.com/muabe/Samples/blob/master/propose_graphtest/
 
 Cube Pager- [Source](https://github.com/muabe/Samples/blob/master/propose_cubePager/src/com/example/cubepager/MainActivity.java) | Paper - [Source](https://github.com/muabe/Samples/blob/master/paper/src/com/markjmind/propose/sample/paper/MainActivity.java)
 ---|---
-[![](https://github.com/muabe/Samples/blob/master/images/pager.gif)](https://https://github.com/muabe/Samples/blob/master/propose_cubePager/src/com/example/cubepager/MainActivity.java) | [![3D_fliper](https://github.com/muabe/Samples/blob/master/images/page_flip.gif)](https://github.com/muabe/Samples/blob/master/paper/src/com/markjmind/propose/sample/paper/MainActivity.java)
+[![](https://github.com/muabe/Samples/blob/master/images/pager.gif)](https://github.com/muabe/Samples/blob/master/propose_cubePager/src/com/example/cubepager/MainActivity.java) | [![3D_fliper](https://github.com/muabe/Samples/blob/master/images/page_flip.gif)](https://github.com/muabe/Samples/blob/master/paper/src/com/markjmind/propose/sample/paper/MainActivity.java)
 
 <br>
 
