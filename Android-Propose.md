@@ -62,7 +62,7 @@ Propose는 고급스럽고 사용자 친화적 모션(부드럽게) 구현과 �
 <br>
 <br>
 
-### Propose 개발
+### Propose 개발 환경
 ---
 
 개발환경 | Android SDK 3.0 이상
@@ -77,7 +77,8 @@ Android Gradle 파일에 아래 코드를 추가하여 라이브러리를 Import
 ```
 compile 'com.markjmind.propose:propose:1.1.+'
 ```
-(Note : Gradle은 Android의 defalut 빌드툴이며 Propose는 JCenter에서 자동 다운로드 됩니다.)
+> Note : Gradle은 Android의 defalut 빌드툴이며 Propose는 JCenter에서 자동 다운로드 됩니다.
+
 <br>
 <br>
 <br>
